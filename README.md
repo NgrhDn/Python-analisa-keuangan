@@ -48,8 +48,7 @@ File Laporan Excel          : perencanaan_keuangan_fix.xlsx
 - Penyesuaian otomatis terhadap inflasi
 
 
-
- Kontribusi
+# Kontribusi
 
 Silakan kirim saran atau bantu pengembangan melalui Pull Request atau buka Issue.
 
